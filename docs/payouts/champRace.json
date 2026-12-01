@@ -336,26 +336,31 @@
       "stadium": "戸田",
       "jcd": 2,
       "slug": "toda",
-      "total": 52,
+      "total": 53,
       "period": {
         "from": "2025/07/15",
-        "to": "2026/11/24"
+        "to": "2026/11/30"
       },
       "ranking": [
         {
           "combo": "1-2-4",
           "count": 5,
-          "share": 9.6
+          "share": 9.4
         },
         {
           "combo": "1-2-3",
           "count": 4,
-          "share": 7.7
+          "share": 7.5
         },
         {
           "combo": "1-4-2",
           "count": 4,
-          "share": 7.7
+          "share": 7.5
+        },
+        {
+          "combo": "1-3-2",
+          "count": 2,
+          "share": 3.8
         },
         {
           "combo": "1-3-5",
@@ -379,11 +384,6 @@
         },
         {
           "combo": "1-2-6",
-          "count": 1,
-          "share": 1.9
-        },
-        {
-          "combo": "1-3-2",
           "count": 1,
           "share": 1.9
         },
@@ -539,6 +539,12 @@
         }
       ],
       "races": [
+        {
+          "date": "2026/11/30",
+          "rno": 12,
+          "combo": "1-3-2",
+          "title": "にっぽん未来プロジェクト競走in戸田"
+        },
         {
           "date": "2026/11/24",
           "rno": 12,
@@ -7243,66 +7249,71 @@
       "stadium": "唐津",
       "jcd": 23,
       "slug": "karatsu",
-      "total": 45,
+      "total": 46,
       "period": {
         "from": "2025/07/20",
-        "to": "2026/11/17"
+        "to": "2026/11/30"
       },
       "ranking": [
         {
           "combo": "1-2-3",
           "count": 5,
-          "share": 11.1
+          "share": 10.9
         },
         {
           "combo": "1-2-4",
           "count": 4,
-          "share": 8.9
+          "share": 8.7
         },
         {
           "combo": "1-3-5",
           "count": 4,
-          "share": 8.9
+          "share": 8.7
         },
         {
           "combo": "1-4-6",
           "count": 3,
-          "share": 6.7
+          "share": 6.5
         },
         {
           "combo": "1-5-4",
           "count": 3,
-          "share": 6.7
+          "share": 6.5
         },
         {
           "combo": "1-2-5",
           "count": 2,
-          "share": 4.4
+          "share": 4.3
         },
         {
           "combo": "1-3-6",
           "count": 2,
-          "share": 4.4
+          "share": 4.3
         },
         {
           "combo": "1-4-3",
           "count": 2,
-          "share": 4.4
+          "share": 4.3
         },
         {
           "combo": "1-6-2",
           "count": 2,
-          "share": 4.4
+          "share": 4.3
         },
         {
           "combo": "3-1-2",
           "count": 2,
-          "share": 4.4
+          "share": 4.3
         },
         {
           "combo": "3-5-6",
           "count": 2,
-          "share": 4.4
+          "share": 4.3
+        },
+        {
+          "combo": "4-5-1",
+          "count": 2,
+          "share": 4.3
         },
         {
           "combo": "1-2-6",
@@ -7340,11 +7351,6 @@
           "share": 2.2
         },
         {
-          "combo": "4-5-1",
-          "count": 1,
-          "share": 2.2
-        },
-        {
           "combo": "5-1-3",
           "count": 1,
           "share": 2.2
@@ -7376,6 +7382,12 @@
         }
       ],
       "races": [
+        {
+          "date": "2026/11/30",
+          "rno": 12,
+          "combo": "4-5-1",
+          "title": "ニッカン・コム杯"
+        },
         {
           "date": "2026/11/17",
           "rno": 12,
