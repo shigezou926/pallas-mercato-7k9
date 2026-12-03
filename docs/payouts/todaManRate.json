@@ -4,34 +4,34 @@
   "threshold": 10000,
   "period": {
     "from": "2025/07/15",
-    "to": "2026/11/30",
-    "days": 263
+    "to": "2026/12/03",
+    "days": 264
   },
-  "totalRaces": 3116,
+  "totalRaces": 3119,
   "manTotal": 538,
   "races": [
     {
       "rno": 1,
-      "races": 263,
+      "races": 264,
       "manCount": 46,
-      "manRate": 17.5,
-      "avgPayout": 6966,
+      "manRate": 17.4,
+      "avgPayout": 6953,
       "maxPayout": 52240
     },
     {
       "rno": 2,
-      "races": 261,
+      "races": 262,
       "manCount": 37,
-      "manRate": 14.2,
-      "avgPayout": 6122,
+      "manRate": 14.1,
+      "avgPayout": 6115,
       "maxPayout": 100800
     },
     {
       "rno": 3,
-      "races": 260,
+      "races": 261,
       "manCount": 45,
-      "manRate": 17.3,
-      "avgPayout": 6627,
+      "manRate": 17.2,
+      "avgPayout": 6620,
       "maxPayout": 56510
     },
     {
