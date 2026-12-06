@@ -328,40 +328,40 @@
       "stadium": "唐津",
       "jcd": 23,
       "slug": "karatsu",
-      "races": 2989,
-      "firstBoat1": 1654,
+      "races": 3001,
+      "firstBoat1": 1661,
       "firstBoat1Rate": 55.3,
       "second": [
         {
           "boat": 2,
-          "count": 595,
-          "share": 36.0
+          "count": 597,
+          "share": 35.9
         },
         {
           "boat": 3,
-          "count": 470,
+          "count": 472,
           "share": 28.4
         },
         {
           "boat": 4,
-          "count": 285,
-          "share": 17.2
+          "count": 287,
+          "share": 17.3
         },
         {
           "boat": 5,
-          "count": 197,
+          "count": 198,
           "share": 11.9
         },
         {
           "boat": 6,
           "count": 107,
-          "share": 6.5
+          "share": 6.4
         }
       ],
       "period": {
         "from": "2025/07/16",
-        "to": "2026/12/05",
-        "days": 251
+        "to": "2026/12/06",
+        "days": 252
       }
     },
     "01": {
@@ -768,24 +768,24 @@
       "stadium": "戸田",
       "jcd": 2,
       "slug": "toda",
-      "races": 3143,
-      "firstBoat1": 1324,
+      "races": 3155,
+      "firstBoat1": 1328,
       "firstBoat1Rate": 42.1,
       "second": [
         {
           "boat": 2,
           "count": 466,
-          "share": 35.2
+          "share": 35.1
         },
         {
           "boat": 3,
-          "count": 337,
+          "count": 339,
           "share": 25.5
         },
         {
           "boat": 4,
           "count": 254,
-          "share": 19.2
+          "share": 19.1
         },
         {
           "boat": 5,
@@ -794,14 +794,14 @@
         },
         {
           "boat": 6,
-          "count": 95,
-          "share": 7.2
+          "count": 97,
+          "share": 7.3
         }
       ],
       "period": {
         "from": "2025/07/15",
-        "to": "2026/12/05",
-        "days": 266
+        "to": "2026/12/06",
+        "days": 267
       }
     },
     "08": {

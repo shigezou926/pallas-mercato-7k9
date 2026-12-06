@@ -336,46 +336,46 @@
       "stadium": "戸田",
       "jcd": 2,
       "slug": "toda",
-      "total": 53,
+      "total": 54,
       "period": {
         "from": "2025/07/15",
-        "to": "2026/11/30"
+        "to": "2026/12/06"
       },
       "ranking": [
         {
           "combo": "1-2-4",
           "count": 5,
-          "share": 9.4
+          "share": 9.3
         },
         {
           "combo": "1-2-3",
           "count": 4,
-          "share": 7.5
+          "share": 7.4
         },
         {
           "combo": "1-4-2",
           "count": 4,
-          "share": 7.5
+          "share": 7.4
         },
         {
           "combo": "1-3-2",
           "count": 2,
-          "share": 3.8
+          "share": 3.7
         },
         {
           "combo": "1-3-5",
           "count": 2,
-          "share": 3.8
+          "share": 3.7
         },
         {
           "combo": "1-5-4",
           "count": 2,
-          "share": 3.8
+          "share": 3.7
         },
         {
           "combo": "6-3-1",
           "count": 2,
-          "share": 3.8
+          "share": 3.7
         },
         {
           "combo": "1-2-5",
@@ -409,6 +409,11 @@
         },
         {
           "combo": "1-5-3",
+          "count": 1,
+          "share": 1.9
+        },
+        {
+          "combo": "1-6-2",
           "count": 1,
           "share": 1.9
         },
@@ -539,6 +544,12 @@
         }
       ],
       "races": [
+        {
+          "date": "2026/12/06",
+          "rno": 12,
+          "combo": "1-6-2",
+          "title": "ステラアートカップ"
+        },
         {
           "date": "2026/11/30",
           "rno": 12,
@@ -7249,36 +7260,36 @@
       "stadium": "唐津",
       "jcd": 23,
       "slug": "karatsu",
-      "total": 46,
+      "total": 47,
       "period": {
         "from": "2025/07/20",
-        "to": "2026/11/30"
+        "to": "2026/12/06"
       },
       "ranking": [
         {
           "combo": "1-2-3",
           "count": 5,
-          "share": 10.9
+          "share": 10.6
         },
         {
           "combo": "1-2-4",
           "count": 4,
-          "share": 8.7
+          "share": 8.5
         },
         {
           "combo": "1-3-5",
           "count": 4,
-          "share": 8.7
+          "share": 8.5
         },
         {
           "combo": "1-4-6",
           "count": 3,
-          "share": 6.5
+          "share": 6.4
         },
         {
           "combo": "1-5-4",
           "count": 3,
-          "share": 6.5
+          "share": 6.4
         },
         {
           "combo": "1-2-5",
@@ -7301,6 +7312,11 @@
           "share": 4.3
         },
         {
+          "combo": "2-1-3",
+          "count": 2,
+          "share": 4.3
+        },
+        {
           "combo": "3-1-2",
           "count": 2,
           "share": 4.3
@@ -7318,70 +7334,71 @@
         {
           "combo": "1-2-6",
           "count": 1,
-          "share": 2.2
+          "share": 2.1
         },
         {
           "combo": "1-3-2",
           "count": 1,
-          "share": 2.2
+          "share": 2.1
         },
         {
           "combo": "1-5-2",
           "count": 1,
-          "share": 2.2
+          "share": 2.1
         },
         {
           "combo": "1-5-3",
           "count": 1,
-          "share": 2.2
-        },
-        {
-          "combo": "2-1-3",
-          "count": 1,
-          "share": 2.2
+          "share": 2.1
         },
         {
           "combo": "3-1-4",
           "count": 1,
-          "share": 2.2
+          "share": 2.1
         },
         {
           "combo": "3-2-6",
           "count": 1,
-          "share": 2.2
+          "share": 2.1
         },
         {
           "combo": "5-1-3",
           "count": 1,
-          "share": 2.2
+          "share": 2.1
         },
         {
           "combo": "5-1-4",
           "count": 1,
-          "share": 2.2
+          "share": 2.1
         },
         {
           "combo": "5-2-1",
           "count": 1,
-          "share": 2.2
+          "share": 2.1
         },
         {
           "combo": "5-2-3",
           "count": 1,
-          "share": 2.2
+          "share": 2.1
         },
         {
           "combo": "5-6-2",
           "count": 1,
-          "share": 2.2
+          "share": 2.1
         },
         {
           "combo": "6-1-2",
           "count": 1,
-          "share": 2.2
+          "share": 2.1
         }
       ],
       "races": [
+        {
+          "date": "2026/12/06",
+          "rno": 12,
+          "combo": "2-1-3",
+          "title": "第11回楽天銀行賞"
+        },
         {
           "date": "2026/11/30",
           "rno": 12,
