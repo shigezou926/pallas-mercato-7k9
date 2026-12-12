@@ -4,12 +4,12 @@
   "threshold": 10000,
   "period": {
     "from": "2025/07/15",
-    "to": "2026/12/10",
-    "days": 514
+    "to": "2026/12/11",
+    "days": 515
   },
   "venueCount": 24,
-  "totalRaces": 77709,
-  "manTotal": 12807,
+  "totalRaces": 77865,
+  "manTotal": 12830,
   "topPayouts": [
     {
       "stadium": "浜名湖",
@@ -19,6 +19,15 @@
       "rno": 8,
       "combo": "6-4-2",
       "payout": 820900
+    },
+    {
+      "stadium": "下関",
+      "jcd": 19,
+      "slug": "shimonoseki",
+      "date": "2026/12/11",
+      "rno": 4,
+      "combo": "6-5-3",
+      "payout": 625030
     },
     {
       "stadium": "常滑",
@@ -91,15 +100,6 @@
       "rno": 6,
       "combo": "6-1-3",
       "payout": 343980
-    },
-    {
-      "stadium": "三国",
-      "jcd": 10,
-      "slug": "mikuni",
-      "date": "2026/04/14",
-      "rno": 2,
-      "combo": "6-2-3",
-      "payout": 336710
     }
   ],
   "arareRanking": [
@@ -115,8 +115,8 @@
       "stadium": "児島",
       "jcd": 16,
       "slug": "kojima",
-      "races": 3046,
-      "manCount": 574,
+      "races": 3058,
+      "manCount": 576,
       "manRate": 18.8
     },
     {
@@ -131,8 +131,8 @@
       "stadium": "三国",
       "jcd": 10,
       "slug": "mikuni",
-      "races": 3200,
-      "manCount": 598,
+      "races": 3212,
+      "manCount": 600,
       "manRate": 18.7
     },
     {
@@ -155,16 +155,16 @@
       "stadium": "戸田",
       "jcd": 2,
       "slug": "toda",
-      "races": 3214,
-      "manCount": 561,
+      "races": 3226,
+      "manCount": 565,
       "manRate": 17.5
     },
     {
       "stadium": "宮島",
       "jcd": 17,
       "slug": "miyajima",
-      "races": 3364,
-      "manCount": 575,
+      "races": 3376,
+      "manCount": 577,
       "manRate": 17.1
     },
     {
@@ -195,32 +195,32 @@
       "stadium": "多摩川",
       "jcd": 5,
       "slug": "tamagawa",
-      "races": 3247,
-      "manCount": 534,
+      "races": 3259,
+      "manCount": 536,
       "manRate": 16.4
     },
     {
       "stadium": "津",
       "jcd": 9,
       "slug": "tsu",
-      "races": 3263,
-      "manCount": 534,
-      "manRate": 16.4
+      "races": 3275,
+      "manCount": 535,
+      "manRate": 16.3
     },
     {
       "stadium": "びわこ",
       "jcd": 11,
       "slug": "biwako",
-      "races": 3257,
-      "manCount": 532,
+      "races": 3269,
+      "manCount": 533,
       "manRate": 16.3
     },
     {
       "stadium": "芦屋",
       "jcd": 21,
       "slug": "ashiya",
-      "races": 3267,
-      "manCount": 532,
+      "races": 3279,
+      "manCount": 534,
       "manRate": 16.3
     },
     {
@@ -235,16 +235,16 @@
       "stadium": "若松",
       "jcd": 20,
       "slug": "wakamatsu",
-      "races": 3186,
-      "manCount": 503,
+      "races": 3198,
+      "manCount": 504,
       "manRate": 15.8
     },
     {
       "stadium": "唐津",
       "jcd": 23,
       "slug": "karatsu",
-      "races": 3029,
-      "manCount": 468,
+      "races": 3041,
+      "manCount": 471,
       "manRate": 15.5
     },
     {
@@ -267,25 +267,25 @@
       "stadium": "蒲郡",
       "jcd": 7,
       "slug": "gamagori",
-      "races": 3165,
-      "manCount": 466,
+      "races": 3177,
+      "manCount": 467,
       "manRate": 14.7
     },
     {
       "stadium": "下関",
       "jcd": 19,
       "slug": "shimonoseki",
-      "races": 3188,
-      "manCount": 452,
+      "races": 3200,
+      "manCount": 454,
       "manRate": 14.2
     },
     {
       "stadium": "尼崎",
       "jcd": 13,
       "slug": "amagasaki",
-      "races": 3121,
+      "races": 3133,
       "manCount": 440,
-      "manRate": 14.1
+      "manRate": 14.0
     },
     {
       "stadium": "福岡",
@@ -305,6 +305,15 @@
       "rno": 8,
       "combo": "6-4-2",
       "payout": 820900
+    },
+    {
+      "stadium": "下関",
+      "jcd": 19,
+      "slug": "shimonoseki",
+      "date": "2026/12/11",
+      "rno": 4,
+      "combo": "6-5-3",
+      "payout": 625030
     },
     {
       "stadium": "常滑",
@@ -395,15 +404,6 @@
       "rno": 1,
       "combo": "6-3-4",
       "payout": 326730
-    },
-    {
-      "stadium": "下関",
-      "jcd": 19,
-      "slug": "shimonoseki",
-      "date": "2025/07/19",
-      "rno": 11,
-      "combo": "6-3-1",
-      "payout": 308730
     },
     {
       "stadium": "戸田",
