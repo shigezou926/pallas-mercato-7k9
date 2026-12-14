@@ -4,12 +4,12 @@
   "threshold": 10000,
   "period": {
     "from": "2025/07/15",
-    "to": "2026/12/12",
-    "days": 516
+    "to": "2026/12/13",
+    "days": 517
   },
   "venueCount": 24,
-  "totalRaces": 78033,
-  "manTotal": 12860,
+  "totalRaces": 78237,
+  "manTotal": 12889,
   "topPayouts": [
     {
       "stadium": "浜名湖",
@@ -115,9 +115,9 @@
       "stadium": "児島",
       "jcd": 16,
       "slug": "kojima",
-      "races": 3070,
-      "manCount": 579,
-      "manRate": 18.9
+      "races": 3082,
+      "manCount": 580,
+      "manRate": 18.8
     },
     {
       "stadium": "桐生",
@@ -139,8 +139,8 @@
       "stadium": "江戸川",
       "jcd": 3,
       "slug": "edogawa",
-      "races": 2992,
-      "manCount": 550,
+      "races": 3004,
+      "manCount": 553,
       "manRate": 18.4
     },
     {
@@ -155,39 +155,39 @@
       "stadium": "戸田",
       "jcd": 2,
       "slug": "toda",
-      "races": 3238,
-      "manCount": 568,
+      "races": 3250,
+      "manCount": 570,
       "manRate": 17.5
     },
     {
       "stadium": "住之江",
       "jcd": 12,
       "slug": "suminoe",
-      "races": 3287,
-      "manCount": 563,
-      "manRate": 17.1
+      "races": 3299,
+      "manCount": 566,
+      "manRate": 17.2
     },
     {
       "stadium": "宮島",
       "jcd": 17,
       "slug": "miyajima",
-      "races": 3388,
-      "manCount": 578,
-      "manRate": 17.1
+      "races": 3400,
+      "manCount": 579,
+      "manRate": 17.0
     },
     {
       "stadium": "丸亀",
       "jcd": 15,
       "slug": "marugame",
-      "races": 3277,
-      "manCount": 551,
+      "races": 3289,
+      "manCount": 553,
       "manRate": 16.8
     },
     {
       "stadium": "浜名湖",
       "jcd": 6,
       "slug": "hamanako",
-      "races": 3392,
+      "races": 3404,
       "manCount": 561,
       "manRate": 16.5
     },
@@ -200,51 +200,51 @@
       "manRate": 16.4
     },
     {
-      "stadium": "芦屋",
-      "jcd": 21,
-      "slug": "ashiya",
-      "races": 3291,
-      "manCount": 539,
-      "manRate": 16.4
-    },
-    {
       "stadium": "津",
       "jcd": 9,
       "slug": "tsu",
-      "races": 3287,
-      "manCount": 536,
+      "races": 3299,
+      "manCount": 537,
       "manRate": 16.3
     },
     {
       "stadium": "びわこ",
       "jcd": 11,
       "slug": "biwako",
-      "races": 3281,
-      "manCount": 536,
+      "races": 3293,
+      "manCount": 537,
+      "manRate": 16.3
+    },
+    {
+      "stadium": "芦屋",
+      "jcd": 21,
+      "slug": "ashiya",
+      "races": 3303,
+      "manCount": 539,
       "manRate": 16.3
     },
     {
       "stadium": "常滑",
       "jcd": 8,
       "slug": "tokoname",
-      "races": 3534,
-      "manCount": 564,
+      "races": 3546,
+      "manCount": 567,
       "manRate": 16.0
     },
     {
       "stadium": "若松",
       "jcd": 20,
       "slug": "wakamatsu",
-      "races": 3210,
-      "manCount": 504,
+      "races": 3222,
+      "manCount": 505,
       "manRate": 15.7
     },
     {
       "stadium": "唐津",
       "jcd": 23,
       "slug": "karatsu",
-      "races": 3053,
-      "manCount": 474,
+      "races": 3065,
+      "manCount": 475,
       "manRate": 15.5
     },
     {
@@ -259,9 +259,9 @@
       "stadium": "徳山",
       "jcd": 18,
       "slug": "tokuyama",
-      "races": 3450,
-      "manCount": 511,
-      "manRate": 14.8
+      "races": 3462,
+      "manCount": 515,
+      "manRate": 14.9
     },
     {
       "stadium": "蒲郡",
@@ -275,24 +275,24 @@
       "stadium": "下関",
       "jcd": 19,
       "slug": "shimonoseki",
-      "races": 3212,
-      "manCount": 455,
+      "races": 3224,
+      "manCount": 457,
       "manRate": 14.2
     },
     {
       "stadium": "尼崎",
       "jcd": 13,
       "slug": "amagasaki",
-      "races": 3145,
-      "manCount": 442,
-      "manRate": 14.1
+      "races": 3157,
+      "manCount": 443,
+      "manRate": 14.0
     },
     {
       "stadium": "福岡",
       "jcd": 22,
       "slug": "fukuoka",
-      "races": 3430,
-      "manCount": 480,
+      "races": 3442,
+      "manCount": 483,
       "manRate": 14.0
     }
   ],
