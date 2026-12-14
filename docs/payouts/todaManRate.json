@@ -4,63 +4,63 @@
   "threshold": 10000,
   "period": {
     "from": "2025/07/15",
-    "to": "2026/12/12",
-    "days": 271
+    "to": "2026/12/13",
+    "days": 272
   },
-  "totalRaces": 3203,
-  "manTotal": 560,
+  "totalRaces": 3215,
+  "manTotal": 562,
   "races": [
     {
       "rno": 1,
-      "races": 271,
-      "manCount": 48,
-      "manRate": 17.7,
-      "avgPayout": 6991,
+      "races": 272,
+      "manCount": 49,
+      "manRate": 18.0,
+      "avgPayout": 7012,
       "maxPayout": 52240
     },
     {
       "rno": 2,
-      "races": 269,
-      "manCount": 38,
-      "manRate": 14.1,
-      "avgPayout": 6086,
+      "races": 270,
+      "manCount": 39,
+      "manRate": 14.4,
+      "avgPayout": 6108,
       "maxPayout": 100800
     },
     {
       "rno": 3,
-      "races": 268,
+      "races": 269,
       "manCount": 50,
-      "manRate": 18.7,
-      "avgPayout": 6924,
+      "manRate": 18.6,
+      "avgPayout": 6907,
       "maxPayout": 56510
     },
     {
       "rno": 4,
-      "races": 267,
+      "races": 268,
       "manCount": 37,
-      "manRate": 13.9,
-      "avgPayout": 6753,
+      "manRate": 13.8,
+      "avgPayout": 6744,
       "maxPayout": 163510
     },
     {
       "rno": 5,
-      "races": 267,
+      "races": 268,
       "manCount": 44,
-      "manRate": 16.5,
-      "avgPayout": 7857,
+      "manRate": 16.4,
+      "avgPayout": 7836,
       "maxPayout": 157650
     },
     {
       "rno": 6,
-      "races": 267,
+      "races": 268,
       "manCount": 36,
-      "manRate": 13.5,
-      "avgPayout": 6122,
+      "manRate": 13.4,
+      "avgPayout": 6111,
       "maxPayout": 73320
     },
     {
       "rno": 7,
-      "races": 265,
+      "races": 266,
       "manCount": 39,
       "manRate": 14.7,
       "avgPayout": 6007,
@@ -68,42 +68,42 @@
     },
     {
       "rno": 8,
-      "races": 266,
+      "races": 267,
       "manCount": 47,
-      "manRate": 17.7,
-      "avgPayout": 7833,
+      "manRate": 17.6,
+      "avgPayout": 7812,
       "maxPayout": 290900
     },
     {
       "rno": 9,
-      "races": 265,
+      "races": 266,
       "manCount": 51,
       "manRate": 19.2,
-      "avgPayout": 7938,
+      "avgPayout": 7916,
       "maxPayout": 151650
     },
     {
       "rno": 10,
-      "races": 266,
+      "races": 267,
       "manCount": 59,
-      "manRate": 22.2,
-      "avgPayout": 9385,
+      "manRate": 22.1,
+      "avgPayout": 9362,
       "maxPayout": 136940
     },
     {
       "rno": 11,
-      "races": 266,
+      "races": 267,
       "manCount": 50,
-      "manRate": 18.8,
-      "avgPayout": 8327,
+      "manRate": 18.7,
+      "avgPayout": 8308,
       "maxPayout": 107490
     },
     {
       "rno": 12,
-      "races": 266,
+      "races": 267,
       "manCount": 61,
-      "manRate": 22.9,
-      "avgPayout": 8317,
+      "manRate": 22.8,
+      "avgPayout": 8293,
       "maxPayout": 63370
     }
   ],
@@ -182,18 +182,18 @@
     },
     {
       "lane": 3,
-      "count": 106,
-      "share": 18.9
+      "count": 108,
+      "share": 19.2
     },
     {
       "lane": 4,
       "count": 117,
-      "share": 20.9
+      "share": 20.8
     },
     {
       "lane": 5,
       "count": 118,
-      "share": 21.1
+      "share": 21.0
     },
     {
       "lane": 6,
@@ -203,12 +203,12 @@
   ],
   "calmRace": {
     "rno": 6,
-    "manRate": 13.5,
-    "avgPayout": 6122
+    "manRate": 13.4,
+    "avgPayout": 6111
   },
   "wildRace": {
     "rno": 12,
-    "manRate": 22.9,
-    "avgPayout": 8317
+    "manRate": 22.8,
+    "avgPayout": 8293
   }
 }
