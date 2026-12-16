@@ -328,40 +328,40 @@
       "stadium": "唐津",
       "jcd": 23,
       "slug": "karatsu",
-      "races": 3061,
-      "firstBoat1": 1693,
-      "firstBoat1Rate": 55.3,
+      "races": 3073,
+      "firstBoat1": 1702,
+      "firstBoat1Rate": 55.4,
       "second": [
         {
           "boat": 2,
-          "count": 607,
-          "share": 35.9
+          "count": 610,
+          "share": 35.8
         },
         {
           "boat": 3,
-          "count": 480,
+          "count": 483,
           "share": 28.4
         },
         {
           "boat": 4,
           "count": 293,
-          "share": 17.3
+          "share": 17.2
         },
         {
           "boat": 5,
-          "count": 203,
+          "count": 205,
           "share": 12.0
         },
         {
           "boat": 6,
-          "count": 110,
+          "count": 111,
           "share": 6.5
         }
       ],
       "period": {
         "from": "2025/07/16",
-        "to": "2026/12/14",
-        "days": 257
+        "to": "2026/12/15",
+        "days": 258
       }
     },
     "01": {
