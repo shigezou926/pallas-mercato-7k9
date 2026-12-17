@@ -4,12 +4,12 @@
   "threshold": 10000,
   "period": {
     "from": "2025/07/15",
-    "to": "2026/12/16",
-    "days": 520
+    "to": "2026/12/17",
+    "days": 521
   },
   "venueCount": 24,
-  "totalRaces": 78729,
-  "manTotal": 12976,
+  "totalRaces": 78885,
+  "manTotal": 13004,
   "topPayouts": [
     {
       "stadium": "浜名湖",
@@ -107,8 +107,8 @@
       "stadium": "鳴門",
       "jcd": 14,
       "slug": "naruto",
-      "races": 3185,
-      "manCount": 604,
+      "races": 3197,
+      "manCount": 606,
       "manRate": 19.0
     },
     {
@@ -131,17 +131,17 @@
       "stadium": "三国",
       "jcd": 10,
       "slug": "mikuni",
-      "races": 3224,
-      "manCount": 602,
+      "races": 3236,
+      "manCount": 604,
       "manRate": 18.7
     },
     {
       "stadium": "江戸川",
       "jcd": 3,
       "slug": "edogawa",
-      "races": 3040,
-      "manCount": 560,
-      "manRate": 18.4
+      "races": 3052,
+      "manCount": 564,
+      "manRate": 18.5
     },
     {
       "stadium": "平和島",
@@ -171,33 +171,33 @@
       "stadium": "宮島",
       "jcd": 17,
       "slug": "miyajima",
-      "races": 3412,
-      "manCount": 582,
+      "races": 3424,
+      "manCount": 585,
       "manRate": 17.1
     },
     {
       "stadium": "丸亀",
       "jcd": 15,
       "slug": "marugame",
-      "races": 3325,
-      "manCount": 564,
+      "races": 3337,
+      "manCount": 567,
       "manRate": 17.0
-    },
-    {
-      "stadium": "浜名湖",
-      "jcd": 6,
-      "slug": "hamanako",
-      "races": 3440,
-      "manCount": 568,
-      "manRate": 16.5
     },
     {
       "stadium": "多摩川",
       "jcd": 5,
       "slug": "tamagawa",
-      "races": 3283,
-      "manCount": 540,
-      "manRate": 16.4
+      "races": 3295,
+      "manCount": 544,
+      "manRate": 16.5
+    },
+    {
+      "stadium": "浜名湖",
+      "jcd": 6,
+      "slug": "hamanako",
+      "races": 3452,
+      "manCount": 569,
+      "manRate": 16.5
     },
     {
       "stadium": "びわこ",
@@ -227,9 +227,9 @@
       "stadium": "常滑",
       "jcd": 8,
       "slug": "tokoname",
-      "races": 3582,
-      "manCount": 571,
-      "manRate": 15.9
+      "races": 3594,
+      "manCount": 574,
+      "manRate": 16.0
     },
     {
       "stadium": "若松",
@@ -251,15 +251,15 @@
       "stadium": "大村",
       "jcd": 24,
       "slug": "omura",
-      "races": 3511,
-      "manCount": 538,
-      "manRate": 15.3
+      "races": 3523,
+      "manCount": 541,
+      "manRate": 15.4
     },
     {
       "stadium": "徳山",
       "jcd": 18,
       "slug": "tokuyama",
-      "races": 3498,
+      "races": 3510,
       "manCount": 522,
       "manRate": 14.9
     },
@@ -267,8 +267,8 @@
       "stadium": "蒲郡",
       "jcd": 7,
       "slug": "gamagori",
-      "races": 3177,
-      "manCount": 467,
+      "races": 3189,
+      "manCount": 468,
       "manRate": 14.7
     },
     {
@@ -283,7 +283,7 @@
       "stadium": "尼崎",
       "jcd": 13,
       "slug": "amagasaki",
-      "races": 3169,
+      "races": 3181,
       "manCount": 447,
       "manRate": 14.1
     },
@@ -291,8 +291,8 @@
       "stadium": "福岡",
       "jcd": 22,
       "slug": "fukuoka",
-      "races": 3478,
-      "manCount": 488,
+      "races": 3490,
+      "manCount": 490,
       "manRate": 14.0
     }
   ],
