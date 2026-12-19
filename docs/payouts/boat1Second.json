@@ -768,29 +768,29 @@
       "stadium": "戸田",
       "jcd": 2,
       "slug": "toda",
-      "races": 3227,
-      "firstBoat1": 1361,
-      "firstBoat1Rate": 42.2,
+      "races": 3239,
+      "firstBoat1": 1364,
+      "firstBoat1Rate": 42.1,
       "second": [
         {
           "boat": 2,
-          "count": 477,
+          "count": 478,
           "share": 35.0
         },
         {
           "boat": 3,
-          "count": 346,
+          "count": 347,
           "share": 25.4
         },
         {
           "boat": 4,
-          "count": 263,
-          "share": 19.3
+          "count": 264,
+          "share": 19.4
         },
         {
           "boat": 5,
           "count": 175,
-          "share": 12.9
+          "share": 12.8
         },
         {
           "boat": 6,
@@ -800,8 +800,8 @@
       ],
       "period": {
         "from": "2025/07/15",
-        "to": "2026/12/14",
-        "days": 273
+        "to": "2026/12/19",
+        "days": 274
       }
     },
     "08": {
