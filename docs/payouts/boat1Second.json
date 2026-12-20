@@ -328,29 +328,29 @@
       "stadium": "唐津",
       "jcd": 23,
       "slug": "karatsu",
-      "races": 3073,
-      "firstBoat1": 1702,
+      "races": 3085,
+      "firstBoat1": 1709,
       "firstBoat1Rate": 55.4,
       "second": [
         {
           "boat": 2,
-          "count": 610,
+          "count": 612,
           "share": 35.8
         },
         {
           "boat": 3,
-          "count": 483,
+          "count": 485,
           "share": 28.4
         },
         {
           "boat": 4,
-          "count": 293,
-          "share": 17.2
+          "count": 295,
+          "share": 17.3
         },
         {
           "boat": 5,
-          "count": 205,
-          "share": 12.0
+          "count": 206,
+          "share": 12.1
         },
         {
           "boat": 6,
@@ -360,8 +360,8 @@
       ],
       "period": {
         "from": "2025/07/16",
-        "to": "2026/12/15",
-        "days": 258
+        "to": "2026/12/20",
+        "days": 259
       }
     },
     "01": {
@@ -768,29 +768,29 @@
       "stadium": "戸田",
       "jcd": 2,
       "slug": "toda",
-      "races": 3239,
-      "firstBoat1": 1364,
+      "races": 3251,
+      "firstBoat1": 1370,
       "firstBoat1Rate": 42.1,
       "second": [
         {
           "boat": 2,
           "count": 478,
-          "share": 35.0
+          "share": 34.9
         },
         {
           "boat": 3,
-          "count": 347,
+          "count": 348,
           "share": 25.4
         },
         {
           "boat": 4,
-          "count": 264,
-          "share": 19.4
+          "count": 267,
+          "share": 19.5
         },
         {
           "boat": 5,
-          "count": 175,
-          "share": 12.8
+          "count": 177,
+          "share": 12.9
         },
         {
           "boat": 6,
@@ -800,8 +800,8 @@
       ],
       "period": {
         "from": "2025/07/15",
-        "to": "2026/12/19",
-        "days": 274
+        "to": "2026/12/20",
+        "days": 275
       }
     },
     "08": {
