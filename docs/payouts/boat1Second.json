@@ -328,40 +328,40 @@
       "stadium": "唐津",
       "jcd": 23,
       "slug": "karatsu",
-      "races": 3097,
-      "firstBoat1": 1717,
-      "firstBoat1Rate": 55.4,
+      "races": 3109,
+      "firstBoat1": 1727,
+      "firstBoat1Rate": 55.5,
       "second": [
         {
           "boat": 2,
-          "count": 614,
+          "count": 618,
           "share": 35.8
         },
         {
           "boat": 3,
-          "count": 488,
-          "share": 28.4
+          "count": 492,
+          "share": 28.5
         },
         {
           "boat": 4,
-          "count": 298,
-          "share": 17.4
+          "count": 299,
+          "share": 17.3
         },
         {
           "boat": 5,
-          "count": 206,
+          "count": 207,
           "share": 12.0
         },
         {
           "boat": 6,
           "count": 111,
-          "share": 6.5
+          "share": 6.4
         }
       ],
       "period": {
         "from": "2025/07/16",
-        "to": "2026/12/21",
-        "days": 260
+        "to": "2026/12/22",
+        "days": 261
       }
     },
     "01": {
@@ -768,29 +768,29 @@
       "stadium": "戸田",
       "jcd": 2,
       "slug": "toda",
-      "races": 3263,
-      "firstBoat1": 1375,
-      "firstBoat1Rate": 42.1,
+      "races": 3275,
+      "firstBoat1": 1381,
+      "firstBoat1Rate": 42.2,
       "second": [
         {
           "boat": 2,
           "count": 478,
-          "share": 34.8
+          "share": 34.6
         },
         {
           "boat": 3,
-          "count": 349,
-          "share": 25.4
+          "count": 352,
+          "share": 25.5
         },
         {
           "boat": 4,
-          "count": 269,
+          "count": 270,
           "share": 19.6
         },
         {
           "boat": 5,
-          "count": 177,
-          "share": 12.9
+          "count": 179,
+          "share": 13.0
         },
         {
           "boat": 6,
@@ -800,8 +800,8 @@
       ],
       "period": {
         "from": "2025/07/15",
-        "to": "2026/12/21",
-        "days": 276
+        "to": "2026/12/22",
+        "days": 277
       }
     },
     "08": {
