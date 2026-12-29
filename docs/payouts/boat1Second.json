@@ -328,29 +328,29 @@
       "stadium": "唐津",
       "jcd": 23,
       "slug": "karatsu",
-      "races": 3145,
-      "firstBoat1": 1749,
+      "races": 3157,
+      "firstBoat1": 1755,
       "firstBoat1Rate": 55.6,
       "second": [
         {
           "boat": 2,
-          "count": 630,
-          "share": 36.0
+          "count": 633,
+          "share": 36.1
         },
         {
           "boat": 3,
-          "count": 498,
-          "share": 28.5
+          "count": 499,
+          "share": 28.4
         },
         {
           "boat": 4,
-          "count": 302,
+          "count": 303,
           "share": 17.3
         },
         {
           "boat": 5,
-          "count": 207,
-          "share": 11.8
+          "count": 208,
+          "share": 11.9
         },
         {
           "boat": 6,
@@ -360,8 +360,8 @@
       ],
       "period": {
         "from": "2025/07/16",
-        "to": "2026/12/25",
-        "days": 264
+        "to": "2026/12/29",
+        "days": 265
       }
     },
     "01": {
@@ -768,40 +768,40 @@
       "stadium": "戸田",
       "jcd": 2,
       "slug": "toda",
-      "races": 3323,
-      "firstBoat1": 1406,
+      "races": 3335,
+      "firstBoat1": 1410,
       "firstBoat1Rate": 42.3,
       "second": [
         {
           "boat": 2,
-          "count": 485,
+          "count": 486,
           "share": 34.5
         },
         {
           "boat": 3,
-          "count": 358,
+          "count": 360,
           "share": 25.5
         },
         {
           "boat": 4,
           "count": 275,
-          "share": 19.6
+          "share": 19.5
         },
         {
           "boat": 5,
           "count": 181,
-          "share": 12.9
+          "share": 12.8
         },
         {
           "boat": 6,
-          "count": 107,
-          "share": 7.6
+          "count": 108,
+          "share": 7.7
         }
       ],
       "period": {
         "from": "2025/07/15",
-        "to": "2026/12/28",
-        "days": 281
+        "to": "2026/12/29",
+        "days": 282
       }
     },
     "08": {
