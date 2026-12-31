@@ -328,40 +328,40 @@
       "stadium": "唐津",
       "jcd": 23,
       "slug": "karatsu",
-      "races": 3169,
-      "firstBoat1": 1760,
-      "firstBoat1Rate": 55.5,
+      "races": 3181,
+      "firstBoat1": 1768,
+      "firstBoat1Rate": 55.6,
       "second": [
         {
           "boat": 2,
-          "count": 634,
+          "count": 636,
           "share": 36.0
         },
         {
           "boat": 3,
-          "count": 499,
-          "share": 28.4
+          "count": 501,
+          "share": 28.3
         },
         {
           "boat": 4,
-          "count": 306,
+          "count": 308,
           "share": 17.4
         },
         {
           "boat": 5,
-          "count": 209,
+          "count": 211,
           "share": 11.9
         },
         {
           "boat": 6,
           "count": 112,
-          "share": 6.4
+          "share": 6.3
         }
       ],
       "period": {
         "from": "2025/07/16",
-        "to": "2026/12/30",
-        "days": 266
+        "to": "2026/12/31",
+        "days": 267
       }
     },
     "01": {
@@ -768,28 +768,28 @@
       "stadium": "戸田",
       "jcd": 2,
       "slug": "toda",
-      "races": 3347,
-      "firstBoat1": 1415,
-      "firstBoat1Rate": 42.3,
+      "races": 3359,
+      "firstBoat1": 1423,
+      "firstBoat1Rate": 42.4,
       "second": [
         {
           "boat": 2,
-          "count": 489,
-          "share": 34.6
+          "count": 490,
+          "share": 34.4
         },
         {
           "boat": 3,
-          "count": 360,
+          "count": 362,
           "share": 25.4
         },
         {
           "boat": 4,
-          "count": 275,
-          "share": 19.4
+          "count": 279,
+          "share": 19.6
         },
         {
           "boat": 5,
-          "count": 183,
+          "count": 184,
           "share": 12.9
         },
         {
@@ -800,8 +800,8 @@
       ],
       "period": {
         "from": "2025/07/15",
-        "to": "2026/12/30",
-        "days": 283
+        "to": "2026/12/31",
+        "days": 284
       }
     },
     "08": {

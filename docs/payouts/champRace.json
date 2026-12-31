@@ -336,46 +336,46 @@
       "stadium": "戸田",
       "jcd": 2,
       "slug": "toda",
-      "total": 56,
+      "total": 57,
       "period": {
         "from": "2025/07/15",
-        "to": "2026/12/24"
+        "to": "2026/12/31"
       },
       "ranking": [
         {
           "combo": "1-2-4",
           "count": 5,
-          "share": 8.9
+          "share": 8.8
         },
         {
           "combo": "1-4-2",
           "count": 5,
-          "share": 8.9
+          "share": 8.8
         },
         {
           "combo": "1-2-3",
           "count": 4,
-          "share": 7.1
+          "share": 7.0
         },
         {
           "combo": "1-3-2",
-          "count": 2,
-          "share": 3.6
+          "count": 3,
+          "share": 5.3
         },
         {
           "combo": "1-3-5",
           "count": 2,
-          "share": 3.6
+          "share": 3.5
         },
         {
           "combo": "1-5-4",
           "count": 2,
-          "share": 3.6
+          "share": 3.5
         },
         {
           "combo": "6-3-1",
           "count": 2,
-          "share": 3.6
+          "share": 3.5
         },
         {
           "combo": "1-2-5",
@@ -549,6 +549,12 @@
         }
       ],
       "races": [
+        {
+          "date": "2026/12/31",
+          "rno": 12,
+          "combo": "1-3-2",
+          "title": "第45回ゴールドカップ・デイリースポーツ杯"
+        },
         {
           "date": "2026/12/24",
           "rno": 12,
